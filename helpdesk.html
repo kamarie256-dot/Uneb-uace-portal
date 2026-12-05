@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNEB Candidate Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="helpdesk.html">Help Desk</a>
+        <a href="guidelines.html">Examination Guidelines</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Candidate and Parent Help Desk</h2>
+    <p>Complete this form to submit an examination-related enquiry.</p>
+
+    <form action="#" method="get">
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telephone">Telephone Number:</label>
+        <input type="tel" id="telephone" name="telephone"
+               pattern="0[0-9]{9}" placeholder="e.g. 0771234567" required>
+
+        <!-- Index number pattern used: CentreNumber/CandidateNumber/Year.
+             Example: U1234/001/2026. This is a demonstration pattern. -->
+        <label for="index">UACE Index Number:</label>
+        <input type="text" id="index" name="index"
+               pattern="[A-Z][0-9]{4}/[0-9]{3}/2026"
+               placeholder="U1234/001/2026" required>
+
+        <label for="district">District:</label>
+        <select id="district" name="district" required>
+            <option value="">Select your district</option>
+            <option>Kampala</option>
+            <option>Wakiso</option>
+            <option>Jinja</option>
+            <option>Mukono</option>
+            <option>Mbarara</option>
+            <option>Gulu</option>
+        </select>
+
+        <fieldset>
+            <legend>Who is making the enquiry?</legend>
+            <label><input type="radio" name="person" value="Candidate" required> Candidate</label>
+            <label><input type="radio" name="person" value="Parent"> Parent</label>
+            <label><input type="radio" name="person" value="School"> School</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Topic of Enquiry</legend>
+            <label><input type="checkbox" name="topic" value="Timetable"> Timetable</label>
+            <label><input type="checkbox" name="topic" value="Examination Rules"> Examination Rules</label>
+            <label><input type="checkbox" name="topic" value="Malpractice"> Reporting Malpractice</label>
+            <label><input type="checkbox" name="topic" value="Examination Centre"> Examination Centre</label>
+            <label><input type="checkbox" name="topic" value="Other"> Other</label>
+        </fieldset>
+
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+
+    </form>
+
+    <p>
+        <a class="button-link" href="https://uneb.ac.ug"
+           target="_blank" rel="noopener noreferrer">UNEB SITE</a>
+    </p>
+</main>
+
+<footer>
+    <p>UNEB Support Desk | Kampala, Uganda</p>
+    <p>&copy; 2026 UNEB UACE Candidate Support Portal.</p>
+</footer>
+
+</body>
+</html>

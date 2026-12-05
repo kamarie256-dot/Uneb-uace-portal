@@ -1,0 +1,196 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f4;
+    color: #333333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #174d36;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0 0 15px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #d4a017;
+    color: #17251d;
+    border-radius: 5px;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    width: 92%;
+    margin: 25px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h2, h3 {
+    color: #174d36;
+}
+
+section, article {
+    margin-bottom: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Square bullet points */
+.square-list {
+    list-style-type: square;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+caption {
+    font-weight: bold;
+    padding: 12px;
+    color: #174d36;
+}
+
+th, td {
+    border: 1px solid #777777;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    background-color: #174d36;
+    color: white;
+}
+
+th {
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #e4eee8;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+fieldset {
+    border: 1px solid #aaaaaa;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+fieldset label {
+    display: block;
+    margin: 8px 0;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+button, .button-link {
+    background-color: #174d36;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    width: fit-content;
+}
+
+button:hover, .button-link:hover {
+    background-color: #d4a017;
+    color: #17251d;
+}
+
+/* Footer */
+footer {
+    background-color: #174d36;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Mobile phone display */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        padding: 7px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+}
